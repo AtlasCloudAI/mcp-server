@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Atlas Cloud documentation
+    url: https://www.atlascloud.ai/docs
+    about: Guides for accounts, billing, models and the API.
+  - name: Discord
+    url: https://discord.gg/MWmMr4q9es
+    about: Ask questions and talk to the team.

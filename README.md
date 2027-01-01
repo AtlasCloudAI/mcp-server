@@ -130,6 +130,23 @@ In `.vscode/mcp.json`:
 }
 ```
 
+**Agent Foundation (a13n)**
+
+Add the hosted endpoint (`https://mcp.atlascloud.ai/mcp`) using OAuth dynamic client registration via the [Atlas Cloud listing on Agent Foundation](https://a13n.dev/integrations/#atlas-cloud), or configure it directly in Harness UI:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-atlas-cloud
+name: Atlas Cloud
+transport:
+  url: https://mcp.atlascloud.ai/mcp
+  oauth:
+    registration: dcr
+```
+
+When prompted, complete OAuth 2.1 sign-in in your browser. No API key is required for this remote connection.
+
 **Other MCP clients**
 
 Most take the endpoint under an `mcpServers` key. The exact field names differ between clients — some want the transport spelled out, others infer it from the URL — so check your client's own MCP documentation.
